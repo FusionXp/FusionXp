@@ -75,11 +75,11 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
       <p><a href="https://fusionxp.github.io/Backrooms/">▶ Ver el juego</a> · <a href="https://github.com/FusionXp/Backrooms">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/FusionXp/ultima-marea"><img src="img/marea.jpg" alt="Dibujo de un faro, el mar y un barco al anochecer" width="100%"></a>
+      <a href="https://fusionxp.github.io/ultima-marea/"><img src="img/marea.jpg" alt="Una antorcha en la mano y el faro de la isla al anochecer, en Última Marea" width="100%"></a>
       <h3>🌊 Última Marea</h3>
-      <p><code>Prototipo sin terminar</code></p>
-      <p>Supervivencia en una isla, en primera persona, hecho en Unity 6 (HDRP). Lo cerré porque tenía demasiados errores, pero aprendí Unity y a generar una isla completa por código.</p>
-      <p><a href="https://github.com/FusionXp/ultima-marea">Código</a></p>
+      <p><code>Demo jugable</code></p>
+      <p>Supervivencia en primera persona: naufragas con tu gato en una isla donde el mar borra lo que toca. Lo empecé en Unity y lo rehíce en Godot.</p>
+      <p><a href="https://fusionxp.github.io/ultima-marea/">▶ Ver página</a> · <a href="https://github.com/FusionXp/ultima-marea/releases/latest">⬇ Windows</a> · <a href="https://github.com/FusionXp/ultima-marea">Código</a></p>
     </td>
   </tr>
 </table>
