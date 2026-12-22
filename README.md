@@ -26,22 +26,64 @@
 > Idioma:   Español · aprendiendo 日本語
 ```
 
-Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi primera app Android para un negocio real y ahora creo juegos con mi propio estudio, en Godot y también en Unity.
+Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi primera app Android para un negocio real y ahora creo juegos con mi propio estudio, en Godot y también en Unity. También hago apps y páginas para negocios. [¿Tienes uno? Hablemos](https://fusionxp.github.io/#services).
 
 ---
 
 ## 🎮 Mis proyectos
 
-| | Proyecto | Qué es | Estado |
-|:-:|---|---|:-:|
-| 👻 | [**Backrooms**](https://fusionxp.github.io/Backrooms/) | Juego 3D de terror con puzzles y sonido envolvente, hecho en Godot | `Beta 0.4` |
-| 🍰 | [**Tradición Gourmet**](https://fusionxp.github.io/tradiciongourmet/) | App de pedidos de cakes con carrito y envío por WhatsApp (Android y web) | `Terminado` |
-| 🌸 | [**Kotoba no Mura**](https://github.com/FusionXp/kotoba-no-mura) · [▶ jugar](https://fusionxp.github.io/kotoba-no-mura/jugar/) · [⬇ Windows](https://fusionxp.github.io/kotoba-no-mura/descargas/KotobaNoMura-v0.1-Windows.zip) | Juego pixel art tranquilo para aprender japonés desde cero, hecho en Godot. Se juega en el navegador o en Windows | `v0.1 jugable` |
-| 🌊 | [**Última Marea**](https://github.com/FusionXp/ultima-marea) | Juego de supervivencia en una isla, en primera persona, hecho en Unity 6 (HDRP) | `Prototipo sin terminar` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fusionxp.github.io/comanda/"><img src="img/comanda.jpg" alt="Hamburguesa junto a dos celulares con el menú de Comanda" width="100%"></a>
+      <h3>🍗 Comanda</h3>
+      <p><code>Demo · Nuevo</code></p>
+      <p>Sistema de pedidos para restaurantes: menú con fotos, carrito, pedido por WhatsApp y panel para el dueño. El mismo código sirve para varios locales.</p>
+      <p><a href="https://fusionxp.github.io/comanda/">▶ Probar</a> · <a href="https://fusionxp.github.io/comanda/panel.html">Panel del dueño</a> · <a href="https://github.com/FusionXp/fusionxp.github.io/tree/main/comanda">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fusionxp.github.io/agenda/"><img src="img/agenda.jpg" alt="Consultorio junto a un celular con el calendario de Agenda" width="100%"></a>
+      <h3>🌅 Agenda</h3>
+      <p><code>Demo · Nuevo</code></p>
+      <p>Citas para una consulta psicológica: calendario, código para cancelar y panel privado con login. Dos personas nunca quedan a la misma hora.</p>
+      <p><a href="https://fusionxp.github.io/agenda/">▶ Probar</a> · <a href="https://fusionxp.github.io/agenda/panel.html">Panel privado</a> · <a href="https://github.com/FusionXp/fusionxp.github.io/tree/main/agenda">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fusionxp.github.io/tradiciongourmet/"><img src="img/tradicion.jpg" alt="Cake de banana junto a un celular con la app de Tradición Gourmet" width="100%"></a>
+      <h3>🍰 Tradición Gourmet</h3>
+      <p><code>Terminado</code></p>
+      <p>App de pedidos de cakes para un negocio real, con carrito y envío por WhatsApp. Para Android y web.</p>
+      <p><a href="https://fusionxp.github.io/tradiciongourmet/">▶ Abrir</a> · <a href="https://github.com/FusionXp/tradiciongourmet">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fusionxp.github.io/kotoba-no-mura/"><img src="img/kotoba.jpg" alt="Pueblo japonés en pixel art de Kotoba no Mura" width="100%"></a>
+      <h3>🌸 Kotoba no Mura</h3>
+      <p><code>v0.1 jugable</code></p>
+      <p>Juego pixel art tranquilo para aprender japonés desde cero: 12 capítulos, 46 lecciones y 14 vecinos con su propia historia. Hecho en Godot.</p>
+      <p><a href="https://fusionxp.github.io/kotoba-no-mura/jugar/">▶ Jugar</a> · <a href="https://fusionxp.github.io/kotoba-no-mura/descargas/KotobaNoMura-v0.1-Windows.zip">⬇ Windows</a> · <a href="https://github.com/FusionXp/kotoba-no-mura">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fusionxp.github.io/Backrooms/"><img src="img/backrooms.jpg" alt="Pasillo amarillo y oscuro del juego Backrooms" width="100%"></a>
+      <h3>👻 Backrooms</h3>
+      <p><code>Beta 0.4</code></p>
+      <p>Juego 3D de terror para PC, con puzzles y sonido envolvente. Hecho en Godot.</p>
+      <p><a href="https://fusionxp.github.io/Backrooms/">▶ Ver el juego</a> · <a href="https://github.com/FusionXp/Backrooms">Código</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/FusionXp/ultima-marea"><img src="img/marea.jpg" alt="Dibujo de un faro, el mar y un barco al anochecer" width="100%"></a>
+      <h3>🌊 Última Marea</h3>
+      <p><code>Prototipo sin terminar</code></p>
+      <p>Supervivencia en una isla, en primera persona, hecho en Unity 6 (HDRP). Lo cerré porque tenía demasiados errores, pero aprendí Unity y a generar una isla completa por código.</p>
+      <p><a href="https://github.com/FusionXp/ultima-marea">Código</a></p>
+    </td>
+  </tr>
+</table>
 
-> **Novedad:** Kotoba no Mura ya se puede jugar. 12 capítulos, 46 lecciones de japonés y 14 vecinos con su propia historia. [Visita su página](https://fusionxp.github.io/kotoba-no-mura/) 🌸
-
-> **Sobre Última Marea:** lo cerré porque tenía demasiados errores, pero dejé su código y mis recursos en GitHub. Aprendí Unity, HDRP y a generar una isla completa por código.
+> Comanda y Agenda son demos con negocios y personas inventadas: lo que escribas se queda en tu navegador. El código ya trae la base de datos, los permisos y las pruebas para usarlas de verdad.
 
 ---
 
@@ -55,6 +97,7 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
   <img src="https://img.shields.io/badge/HTML-0B0B14?style=for-the-badge&logo=html5&logoColor=FF2E63">
   <img src="https://img.shields.io/badge/CSS-0B0B14?style=for-the-badge&logo=css&logoColor=FF2E63">
   <img src="https://img.shields.io/badge/JavaScript-0B0B14?style=for-the-badge&logo=javascript&logoColor=FF2E63">
+  <img src="https://img.shields.io/badge/PostgreSQL-0B0B14?style=for-the-badge&logo=postgresql&logoColor=FF2E63">
   <img src="https://img.shields.io/badge/Pixel_Art-0B0B14?style=for-the-badge&logo=aseprite&logoColor=FF2E63">
 </p>
 
@@ -76,5 +119,7 @@ Pixel art       ▰▰▰▰▰▱▱▱▱▱  LV 5
 **"Nunca dejar de creer."**
 
 <img src="https://komarev.com/ghpvc/?username=FusionXp&label=Visitas&color=00f0ff&style=for-the-badge" alt="Visitas">
+
+<sub>Fotos de <a href="https://fusionxp.github.io/comanda/credits.html">Comanda</a> y <a href="https://fusionxp.github.io/agenda/credits.html">Agenda</a>: imágenes de ejemplo con licencia libre.</sub>
 
 </div>
