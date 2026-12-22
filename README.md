@@ -11,6 +11,7 @@
 <br>
 
 <a href="https://fusionxp.github.io"><img src="https://img.shields.io/badge/Portafolio-fusionxp.github.io-00F0FF?style=for-the-badge&labelColor=0B0B14"></a>
+<a href="https://fusionxp.github.io/?lang=en"><img src="https://img.shields.io/badge/Portfolio-In_English-00F0FF?style=for-the-badge&labelColor=0B0B14" alt="Portfolio in English"></a>
 <a href="mailto:joelandres708@gmail.com"><img src="https://img.shields.io/badge/Correo-Escríbeme-FF2E63?style=for-the-badge&labelColor=0B0B14"></a>
 
 </div>
