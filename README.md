@@ -36,8 +36,10 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
 |:-:|---|---|:-:|
 | 👻 | [**Backrooms**](https://fusionxp.github.io/Backrooms/) | Juego 3D de terror con puzzles y sonido envolvente, hecho en Godot | `Beta 0.4` |
 | 🍰 | [**Tradición Gourmet**](https://fusionxp.github.io/tradiciongourmet/) | App de pedidos de cakes con carrito y envío por WhatsApp (Android y web) | `Terminado` |
-| 🌸 | [**Kotoba no Mura**](https://github.com/FusionXp/kotoba-no-mura) · [página](https://fusionxp.github.io/kotoba-no-mura/) | Juego pixel art tranquilo para aprender japonés, hecho en Godot | `v0.1 en desarrollo` |
+| 🌸 | [**Kotoba no Mura**](https://github.com/FusionXp/kotoba-no-mura) · [▶ jugar](https://fusionxp.github.io/kotoba-no-mura/jugar/) · [⬇ Windows](https://fusionxp.github.io/kotoba-no-mura/descargas/KotobaNoMura-v0.1-Windows.zip) | Juego pixel art tranquilo para aprender japonés desde cero, hecho en Godot. Se juega en el navegador o en Windows | `v0.1 jugable` |
 | 🌊 | [**Última Marea**](https://github.com/FusionXp/ultima-marea) | Juego de supervivencia en una isla, en primera persona, hecho en Unity 6 (HDRP) | `Prototipo sin terminar` |
+
+> **Novedad:** Kotoba no Mura ya se puede jugar. 12 capítulos, 46 lecciones de japonés y 14 vecinos con su propia historia. [Visita su página](https://fusionxp.github.io/kotoba-no-mura/) 🌸
 
 > **Sobre Última Marea:** lo cerré porque tenía demasiados errores, pero dejé su código y mis recursos en GitHub. Aprendí Unity, HDRP y a generar una isla completa por código.
 
