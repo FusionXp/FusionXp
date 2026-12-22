@@ -26,7 +26,7 @@
 > Idioma:   Español · aprendiendo 日本語
 ```
 
-Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi primera app Android para un negocio real y ahora creo juegos con mi propio estudio.
+Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi primera app Android para un negocio real y ahora creo juegos con mi propio estudio, en Godot y también en Unity.
 
 ---
 
@@ -36,7 +36,10 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
 |:-:|---|---|:-:|
 | 👻 | [**Backrooms**](https://fusionxp.github.io/Backrooms/) | Juego 3D de terror con puzzles y sonido envolvente, hecho en Godot | `Beta 0.4` |
 | 🍰 | [**Tradición Gourmet**](https://fusionxp.github.io/tradiciongourmet/) | App de pedidos de cakes con carrito y envío por WhatsApp (Android y web) | `Terminado` |
-| 🌸 | **Kotoba no Mura** | Juego pixel art tranquilo para aprender japonés | `En progreso` |
+| 🌸 | [**Kotoba no Mura**](https://github.com/FusionXp/kotoba-no-mura) · [página](https://fusionxp.github.io/kotoba-no-mura/) | Juego pixel art tranquilo para aprender japonés, hecho en Godot | `v0.1 en desarrollo` |
+| 🌊 | [**Última Marea**](https://github.com/FusionXp/ultima-marea) | Juego de supervivencia en una isla, en primera persona, hecho en Unity 6 (HDRP) | `Prototipo sin terminar` |
+
+> **Sobre Última Marea:** lo cerré porque tenía demasiados errores, pero dejé su código y mis recursos en GitHub. Aprendí Unity, HDRP y a generar una isla completa por código.
 
 ---
 
@@ -46,6 +49,7 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
   <img src="https://img.shields.io/badge/Java-0B0B14?style=for-the-badge&logo=openjdk&logoColor=00F0FF">
   <img src="https://img.shields.io/badge/Android_Studio-0B0B14?style=for-the-badge&logo=androidstudio&logoColor=00F0FF">
   <img src="https://img.shields.io/badge/Godot-0B0B14?style=for-the-badge&logo=godotengine&logoColor=00F0FF">
+  <img src="https://img.shields.io/badge/Unity-0B0B14?style=for-the-badge&logo=unity&logoColor=00F0FF">
   <img src="https://img.shields.io/badge/HTML-0B0B14?style=for-the-badge&logo=html5&logoColor=FF2E63">
   <img src="https://img.shields.io/badge/CSS-0B0B14?style=for-the-badge&logo=css&logoColor=FF2E63">
   <img src="https://img.shields.io/badge/JavaScript-0B0B14?style=for-the-badge&logo=javascript&logoColor=FF2E63">
@@ -56,6 +60,7 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
 Java            ▰▰▰▰▰▰▰▱▱▱  LV 7
 Android Studio  ▰▰▰▰▰▰▱▱▱▱  LV 6
 Godot           ▰▰▰▰▰▰▱▱▱▱  LV 6
+Unity           ▰▰▰▱▱▱▱▱▱▱  LV 3
 HTML/CSS/JS     ▰▰▰▰▰▰▱▱▱▱  LV 6
 Pixel art       ▰▰▰▰▰▱▱▱▱▱  LV 5
 ```
