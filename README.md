@@ -68,7 +68,7 @@ Empecé jugando videojuegos y un día quise crearlos. Aprendí Java, hice mi pri
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://fusionxp.github.io/Backrooms/"><img src="img/backrooms.jpg" alt="La Sombra al fondo de un pasillo amarillo, alumbrada con una linterna, en Backrooms" width="100%"></a>
+      <a href="https://fusionxp.github.io/Backrooms/"><img src="img/backrooms-smiler.jpg" alt="El Sonriente en la oscuridad junto al título BACKROOMS" width="100%"></a>
       <h3>👻 Backrooms</h3>
       <p><code>Beta 0.5 · Nuevo</code></p>
       <p>Juego 3D de terror para PC, para mayores de 18: cuatro niveles, cuatro criaturas y siete cinemáticas. Hecho en Godot.</p>
